@@ -1,5 +1,3 @@
-
-
 My Top 5 Learnings
 
 
@@ -13,4 +11,6 @@ My Top 5 Learnings
 4\. Git commits
 
 5\. Git branching and merging
+
+6\. Learned GitHub Pull Requests
 
